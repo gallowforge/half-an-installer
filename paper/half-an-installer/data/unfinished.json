@@ -1,0 +1,26 @@
+{
+ "sh": {
+  "scripts": 162,
+  "cuts": 148847,
+  "unfinished": 49770,
+  "verdict_differs": 8,
+  "silent_differs": 44,
+  "begun_differs": 0,
+  "scripts_with_a_difference": 17,
+  "silent_in_both": 11772,
+  "whole_fails": 0,
+  "by_a_failing_test": 36
+ },
+ "bash": {
+  "scripts": 310,
+  "cuts": 273634,
+  "unfinished": 127579,
+  "verdict_differs": 39,
+  "silent_differs": 87,
+  "begun_differs": 0,
+  "scripts_with_a_difference": 40,
+  "silent_in_both": 29082,
+  "whole_fails": 0,
+  "by_a_failing_test": 48
+ }
+}

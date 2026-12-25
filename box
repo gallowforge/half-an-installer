@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Runs marker scripts in a sandbox: the system read-only, no network but loopback, private /tmp, /home and /dev, nothing of this account.
+here=$(cd "$(dirname "$0")" && pwd)
+exec "$here/run" bwrap --unshare-all --die-with-parent --new-session --clearenv --setenv CUT_SANDBOX yes --setenv PATH /usr/bin \
+  --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib /lib64 --symlink usr/bin /bin --proc /proc --dev /dev --tmpfs /tmp --tmpfs /home --tmpfs /etc \
+  --ro-bind "$here/out/mark" /m/mark --ro-bind "$here/out/cut" /x/cut --ro-bind "$here/tools/deb/x" /x/sh --ro-bind "$here/src" /x/src ${TEXTS:+--ro-bind "$TEXTS" /x/texts} --ro-bind "$here/data/known.txt" /x/known.txt --chdir /tmp "$@"

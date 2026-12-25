@@ -1,0 +1,15 @@
+begun 2026-12-25T18:23:50Z, program 623b9662522d348a, plan e512a900d338c85e
+begun 2026-12-25T18:25:09Z, program b8fec23b5599fa80, plan e512a900d338c85e
+ended 2026-12-25T18:30:43Z
+begun 2026-12-25T18:34:43Z, program 9eff1c3a8bf53dda, plan e512a900d338c85e
+ended 2026-12-25T18:38:24Z
+The second run of 18:34Z was the test of ./rebuild: every count the same, but 201 instead of 202 differing marker cuts (a background command). The files of the run of 18:25Z are kept.
+begun 2026-12-25T20:03:45Z, program 33670a575faa63ee, plan e512a900d338c85e
+The run of 20:03Z was stopped after a minute: a variable set from itself was followed again and again. It had written no count.
+begun 2026-12-25T20:05:15Z, program 3270a251038f0fa5, plan e512a900d338c85e
+ended 2026-12-25T20:11:02Z
+The run of 20:05Z counted with the repaired model. The new check then showed one more small fault, a redirection into a folder inside a list (a && b >/), and everything was run again.
+begun 2026-12-25T20:12:36Z, program b138457c082e566d, plan e512a900d338c85e
+The run of 20:12Z was cut off from outside before its end and is not used.
+begun 2026-12-25T20:14:54Z, program b138457c082e566d, plan e512a900d338c85e
+ended 2026-12-25T20:21:28Z

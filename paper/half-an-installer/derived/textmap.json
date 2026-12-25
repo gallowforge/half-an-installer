@@ -1,0 +1,4573 @@
+{
+ "key": {
+  "calm": "nothing begun",
+  "told": "unfinished, error",
+  "silent": "unfinished, no error",
+  "done": "all done"
+ },
+ "cls": {
+  "n": "calm",
+  "q": "calm",
+  "w": "done",
+  "e": "told",
+  "h": "silent"
+ },
+ "panels": [
+  {
+   "name": "Without protection",
+   "says": "Each line runs when it arrives.",
+   "lines": [
+    [
+     "#!/bin/sh",
+     "qqqqqqqqqq"
+    ],
+    [
+     "set -e",
+     "nnqqqqq"
+    ],
+    [
+     "new=$(mktemp -d)",
+     "nnnqqnnnnnnnnnnqq"
+    ],
+    [
+     "curl -fsSL example.org/t.tgz -o $new/t.tgz",
+     "nnnnnnnnnnnnnnnnnnnnnnnnnnnqqnnnhnnnnhhhhhh"
+    ],
+    [
+     "tar -xzf $new/t.tgz -C $new",
+     "eeeeeeeeeeeeeeeeeehheeeeeehh"
+    ],
+    [
+     "mkdir -p $HOME/.tool",
+     "eeeeeeheeheeehhhhhhhh"
+    ],
+    [
+     "rm -rf $HOME/.tool/old",
+     "eeeeehhhhhhhhehhhhhhhhh"
+    ],
+    [
+     "mv $new/tool $HOME/.tool/now",
+     "eeeeeeeeeeeeeheeehhhhhhhhhhww"
+    ],
+    [
+     "echo \"The tool is ready.\"",
+     "wwwwwwwwwwwwwwwwwwwwwwwwww"
+    ]
+   ],
+   "notes": [
+    "After byte 138 line 7 reads rm -rf $HOME. The home folder was gone, and the shell ended with 0."
+   ]
+  },
+  {
+   "name": "The same lines in braces",
+   "says": "Nothing runs before the closing brace.",
+   "lines": [
+    [
+     "#!/bin/sh",
+     "qqqqqqqqqq"
+    ],
+    [
+     "{",
+     "nn"
+    ],
+    [
+     "set -e",
+     "nnnnnnn"
+    ],
+    [
+     "new=$(mktemp -d)",
+     "nnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "curl -fsSL example.org/t.tgz -o $new/t.tgz",
+     "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "tar -xzf $new/t.tgz -C $new",
+     "nnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "mkdir -p $HOME/.tool",
+     "nnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "rm -rf $HOME/.tool/old",
+     "nnnnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "mv $new/tool $HOME/.tool/now",
+     "nnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "echo \"The tool is ready.\"",
+     "nnnnnnnnnnnnnnnnnnnnnnnnnn"
+    ],
+    [
+     "}",
+     "ww"
+    ]
+   ]
+  }
+ ],
+ "unit": "The ground of a letter says what a cut right after it left behind; the field after a line is its line end. Script written for this figure.",
+ "example": {
+  "text": "#!/bin/sh\nset -e\nnew=$(mktemp -d)\ncurl -fsSL example.org/t.tgz -o $new/t.tgz\ntar -xzf $new/t.tgz -C $new\nmkdir -p $HOME/.tool\nrm -rf $HOME/.tool/old\nmv $new/tool $HOME/.tool/now\necho \"The tool is ready.\"\n",
+  "cuts": [
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    127,
+    "2: s: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    127,
+    "2: se: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    127,
+    "3: n: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    127,
+    "3: ne: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    127,
+    "3: new: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    2,
+    "3: Syntax error: end of file unexpected (expecting \")\")",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [],
+    127,
+    "4: c: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    127,
+    "4: cu: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [],
+    127,
+    "4: cur: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl"
+     ]
+    ],
+    2,
+    "curl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl"
+     ]
+    ],
+    2,
+    "curl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -"
+     ]
+    ],
+    2,
+    "curl: option -: is unknown\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -f"
+     ]
+    ],
+    2,
+    "curl: (2) no URL specified\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fs"
+     ]
+    ],
+    2,
+    "curl: (2) no URL specified\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsS"
+     ]
+    ],
+    2,
+    "curl: (2) no URL specified\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL"
+     ]
+    ],
+    2,
+    "curl: (2) no URL specified\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL"
+     ]
+    ],
+    2,
+    "curl: (2) no URL specified\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL e"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: e",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL ex"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: ex",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL exa"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: exa",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL exam"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: exam",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL examp"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: examp",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL exampl"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: exampl",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example."
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.o"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.o",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.or"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.or",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org/"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org/t"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org/t."
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org/t.t"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      6,
+      "curl -fsSL example.org/t.tg"
+     ]
+    ],
+    6,
+    "curl: (6) Could not resolve host: example.org",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "q"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL example.org/t.tgz -"
+     ]
+    ],
+    2,
+    "curl: option -: is unknown\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL example.org/t.tgz -o"
+     ]
+    ],
+    2,
+    "curl: option -o: requires parameter\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL example.org/t.tgz -o"
+     ]
+    ],
+    2,
+    "curl: option -o: requires parameter\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o $"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL example.org/t.tgz -o"
+     ]
+    ],
+    2,
+    "curl: option -o: requires parameter\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      2,
+      "curl -fsSL example.org/t.tgz -o"
+     ]
+    ],
+    2,
+    "curl: option -o: requires parameter\ncurl: try 'curl --help' for more information",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      23,
+      "curl -fsSL example.org/t.tgz -o /tmp/new"
+     ]
+    ],
+    23,
+    "curl: (23) client returned ERROR on write of 113 bytes",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      23,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/"
+     ]
+    ],
+    23,
+    "curl: (23) client returned ERROR on write of 113 bytes",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "n"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t."
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.t"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tg"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ]
+    ],
+    127,
+    "5: t: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ]
+    ],
+    127,
+    "5: ta: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry '/usr/bin/tar --help' or '/usr/bin/tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry '/usr/bin/tar --help' or '/usr/bin/tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry '/usr/bin/tar --help' or '/usr/bin/tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -x"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: This does not look like a tar archive\n/usr/bin/tar: Exiting with failure status due to previous errors",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xz"
+     ]
+    ],
+    2,
+    "gzip: stdin: unexpected end of file\n/usr/bin/tar: Child returned status 1\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'f'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'f'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf $"
+     ]
+    ],
+    2,
+    "tar (child): $: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'f'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'f'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new"
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new: Cannot read: Is a directory\ntar (child): At beginning of tape, quitting now\ntar (child): Error is not recoverable: exiting now\n\ngzip: stdin: unexpected end of file\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/"
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new/: Cannot read: Is a directory\ntar (child): At beginning of tape, quitting now\ntar (child): Error is not recoverable: exiting now\n\ngzip: stdin: unexpected end of file\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t"
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new/t: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t."
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new/t.: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t.t"
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new/t.t: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t.tg"
+     ]
+    ],
+    2,
+    "tar (child): /tmp/new/t.tg: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\n/usr/bin/tar: Child returned status 2\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t.tgz -"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: -: Not found in archive\n/usr/bin/tar: Exiting with failure status due to previous errors",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf /tmp/new/t.tgz -C"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'C'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf /tmp/new/t.tgz -C"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'C'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      2,
+      "tar -xzf /tmp/new/t.tgz -C $"
+     ]
+    ],
+    2,
+    "/usr/bin/tar: $: Cannot open: No such file or directory\n/usr/bin/tar: Error is not recoverable: exiting now",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf /tmp/new/t.tgz -C"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'C'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      64,
+      "tar -xzf /tmp/new/t.tgz -C"
+     ]
+    ],
+    64,
+    "/usr/bin/tar: option requires an argument -- 'C'\nTry 'tar --help' or 'tar --usage' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    127,
+    "6: m: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    127,
+    "6: mk: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    127,
+    "6: mkd: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ]
+    ],
+    127,
+    "6: mkdi: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir -p"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir -p"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p $"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir -p"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir -p"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      1,
+      "mkdir -p"
+     ]
+    ],
+    1,
+    "mkdir: missing operand\nTry '/usr/bin/mkdir --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/."
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.t"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.to"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.too"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ]
+    ],
+    127,
+    "7: r: not found",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      1,
+      "rm"
+     ]
+    ],
+    1,
+    "rm: missing operand\nTry '/usr/bin/rm --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      1,
+      "rm"
+     ]
+    ],
+    1,
+    "rm: missing operand\nTry '/usr/bin/rm --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      1,
+      "rm -"
+     ]
+    ],
+    1,
+    "rm: cannot remove '-': No such file or directory",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      1,
+      "rm -r"
+     ]
+    ],
+    1,
+    "rm: missing operand\nTry '/usr/bin/rm --help' for more information.",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf $"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you"
+     ]
+    ],
+    0,
+    "",
+    null,
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/"
+     ]
+    ],
+    0,
+    "",
+    null,
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      1,
+      "rm -rf /home/you/."
+     ]
+    ],
+    1,
+    "rm: refusing to remove '.' or '..' directory: skipping '/home/you/.'",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.t"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.to"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.too"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/o"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/ol"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/old/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ]
+    ],
+    127,
+    "8: m: not found",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv"
+     ]
+    ],
+    1,
+    "mv: missing file operand\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv"
+     ]
+    ],
+    1,
+    "mv: missing file operand\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv $"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '$'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv"
+     ]
+    ],
+    1,
+    "mv: missing file operand\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv"
+     ]
+    ],
+    1,
+    "mv: missing file operand\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/t"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/t'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/to"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/to'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/too"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/too'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/tool"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/tool'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/tool"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/tool'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool $"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/tool"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/tool'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/tool"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/tool'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      1,
+      "mv /tmp/new/tool"
+     ]
+    ],
+    1,
+    "mv: missing destination file operand after '/tmp/new/tool'\nTry '/usr/bin/mv --help' for more information.",
+    [
+     "~/letters/one",
+     "~/notes"
+    ],
+    "e"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes",
+     "~/tool"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes",
+     "~/tool"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/."
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/letters/one",
+     "~/notes",
+     "~/tool"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.t"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.t",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.to"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.to",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.too"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.too",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/tool",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/n"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/n",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/no"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/no",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "h"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    127,
+    "9: e: not found",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    127,
+    "9: ec: not found",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    127,
+    "9: ech: not found",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    2,
+    "9: Syntax error: Unterminated quoted string",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ],
+   [
+    [
+     [
+      0,
+      "curl -fsSL example.org/t.tgz -o /tmp/new/t.tgz"
+     ],
+     [
+      0,
+      "tar -xzf /tmp/new/t.tgz -C /tmp/new"
+     ],
+     [
+      0,
+      "mkdir -p /home/you/.tool"
+     ],
+     [
+      0,
+      "rm -rf /home/you/.tool/old"
+     ],
+     [
+      0,
+      "mv /tmp/new/tool /home/you/.tool/now"
+     ]
+    ],
+    0,
+    "",
+    [
+     "~/.tool/now",
+     "~/letters/one",
+     "~/notes"
+    ],
+    "w"
+   ]
+  ],
+  "first": 138
+ }
+}

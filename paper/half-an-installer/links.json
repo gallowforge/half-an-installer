@@ -1,0 +1,47 @@
+{
+ "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/sh.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.arp242.net/curl-to-sh.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://pforret.github.io/curlpipebash/best-practices/invocation/": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://curl.se/docs/manpage.html": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.17487/RFC9112": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://doi.org/10.17487/RFC8446": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-pillai.pdf": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/1810.02904": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.1145/3830418.3843861": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ }
+}

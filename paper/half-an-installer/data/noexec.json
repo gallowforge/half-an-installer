@@ -1,0 +1,11 @@
+{
+ "kinds": {
+  "in": 7,
+  "other": 1,
+  "here": 2
+ },
+ "scripts": 495,
+ "cuts": 29580,
+ "differ": 10,
+ "whole_refused": 2
+}

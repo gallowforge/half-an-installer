@@ -1,0 +1,8 @@
+kind = "bars"
+print = "page"
+data = "derived/bars.json"
+title = "Cut after any byte: {{silent.count}} of {{n}} scripts can stop unfinished without an error, {{narrow.count}} even by the narrow rule"
+holds = "silent.v > narrow.v and narrow.v > 0 and narrow.outside.v == 0 and told.v == 0"
+subtitle = "What the shell has run, and whether an error is reported, when the download ends at that byte"
+note = "Computed from the text; no script was run. Unfinished: a command that may change something has run, and another one has not. Narrow rule: something lasting is in place, and something lasting is missing. A byte is not a probability: how often downloads break, and where, is not known."
+alt = "{{n}} thin bars, one for each script, from its first to its last byte. {{safe.count}} hold no cut that leaves them unfinished: grey while nothing has begun, then bare when all is done. The other {{silent.count}} have dark grey parts, where a cut leaves the script unfinished and an error is reported, and orange parts, where nothing is reported. {{narrow.count}} of them, at the bottom, are silent by the narrow rule too."

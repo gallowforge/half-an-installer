@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+cd "$(dirname "$0")"; K=$PWD/paper-kit
+[ -x out/cut ] || ./build.sh
+[ -x "$K/.venv/bin/python" ] || "$K/paper" setup
+PYTHONPATH=$K PYTHONDONTWRITEBYTECODE=1 exec ./run "$K/.venv/bin/python" -m pytest -q -p no:cacheprovider tests "$@"

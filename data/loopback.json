@@ -1,0 +1,1988 @@
+{
+"body_marks": 6,
+"cut_marks": 4,
+"forms": [
+{
+"tls": false,
+"kind": "length",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "variable",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "variable",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "variable",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "variable",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "file",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "file",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "variable",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": false,
+"kind": "none",
+"form": "variable",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "variable",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "variable",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 15 bytes missing"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "variable",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "variable",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "file",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "file",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "variable",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"tls": true,
+"kind": "none",
+"form": "variable",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": null,
+"says": ""
+}
+],
+"whole": [
+{
+"form": "pipe",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"form": "pipe",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": 0,
+"says": ""
+},
+{
+"form": "pipefail",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "pipefail",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "string",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "string",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "subst",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "subst",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "file",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "file",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "variable",
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+},
+{
+"form": "variable",
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": null,
+"says": ""
+}
+],
+"records": [
+{
+"passed": 2000,
+"got": 0,
+"curl": 35
+},
+{
+"passed": 3000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 4000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 5000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 6000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 7000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 8000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 9000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 10000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 11000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 12000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 13000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 14000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 15000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 16000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 17000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 18000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 19000,
+"got": 0,
+"curl": 56
+},
+{
+"passed": 20000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 21000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 22000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 23000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 24000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 25000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 26000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 27000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 28000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 29000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 30000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 31000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 32000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 33000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 34000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 35000,
+"got": 16297,
+"curl": 56
+},
+{
+"passed": 36000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 37000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 38000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 39000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 40000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 41000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 42000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 43000,
+"got": 32681,
+"curl": 56
+},
+{
+"passed": 44000,
+"got": 40000,
+"curl": 0
+}
+],
+"braces": [
+{
+"tls": false,
+"kind": "length",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing"
+},
+{
+"tls": false,
+"kind": "length",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "chunked",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 0,
+"says": "/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 0,
+"says": "/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "f.sh: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": false,
+"kind": "none",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "f.sh: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing\n/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing"
+},
+{
+"tls": true,
+"kind": "length",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) end of response with 17 bytes missing"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 18,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining\n/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "chunked",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 18,
+"curl": null,
+"says": "curl: (18) transfer closed with outstanding read data remaining"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipe",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": 0,
+"says": "/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "pipe",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": 0,
+"says": "/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "string",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/x/sh/dash_0.5.12-12/usr/bin/dash: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "string",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/x/sh/bash_5.2.37-2+b11/usr/bin/bash: -c: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "subst",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/dev/fd/63: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "subst",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "/dev/fd/63: line 6: syntax error: unexpected end of file"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "file",
+"shell": "dash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "f.sh: 5: Syntax error: end of file unexpected (expecting \"}\")"
+},
+{
+"tls": true,
+"kind": "none",
+"form": "file",
+"shell": "bash",
+"marks": [],
+"status": 2,
+"curl": null,
+"says": "f.sh: line 6: syntax error: unexpected end of file"
+}
+],
+"inside_a_word": [
+{
+"shell": "dash",
+"marks": [
+1,
+2,
+3
+],
+"status": 127,
+"curl": 18,
+"says": "curl: (18) end of response with 19 bytes missing\n/x/sh/dash_0.5.12-12/usr/bin/dash: 4: ma: not found"
+},
+{
+"shell": "bash",
+"marks": [
+1,
+2,
+3
+],
+"status": 127,
+"curl": 18,
+"says": "curl: (18) end of response with 19 bytes missing\n/x/sh/bash_5.2.37-2+b11/usr/bin/bash: line 4: ma: command not found"
+}
+],
+"while_open": [
+{
+"text": "short",
+"sent": 27,
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing",
+"ran_while_open": false
+},
+{
+"text": "short",
+"sent": 27,
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 15 bytes missing",
+"ran_while_open": false
+},
+{
+"text": "long",
+"sent": 20000,
+"shell": "dash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 28042 bytes missing",
+"ran_while_open": true
+},
+{
+"text": "long",
+"sent": 20000,
+"shell": "bash",
+"marks": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"status": 0,
+"curl": 18,
+"says": "curl: (18) end of response with 28042 bytes missing",
+"ran_while_open": true
+}
+],
+"silent_flag": {
+"marks": [
+1,
+2,
+3,
+4
+],
+"status": 0,
+"curl": 18,
+"says": ""
+}
+}

@@ -1,0 +1,16 @@
+{
+ "what": "The reader of the review, a language model that did not write the paper, read a random draw of the scripts that the first run had called silent, and said for each whether any of its cuts leaves half an installation",
+ "model": "Claude Sonnet 5.6",
+ "read": 30,
+ "none_survives": 8,
+ "own": {
+  "what": "20 scripts drawn (seed 20261228) from those that the narrow reading counts, one of their silent cuts each, read by Claude Opus 5.6, which wrote the program: what is in place and what is missing",
+  "read": 20,
+  "weak": 4,
+  "why": {
+   "a finished file still waiting beside its place, under another name": 2,
+   "a download in the current folder, nothing installed yet": 1,
+   "package managers of several systems in a row, of which one machine has only one": 1
+  }
+ }
+}

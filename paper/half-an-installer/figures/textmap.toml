@@ -1,0 +1,8 @@
+kind = "textmap"
+print = "page"
+data = "derived/textmap.json"
+title = "Two added lines, and no cut leaves this script unfinished"
+holds = "ex.silent.v > 0 and ex.braces.half.v == 0 and ex.differ.v == 0"
+subtitle = "A small install script and the same script between braces, really run in a sandbox, once for every cut"
+note = "Real tar, mkdir, rm and mv on a made-up home folder without a network; curl read the archive from a file. dash and bash left the same files and the same status after each of the {{ex.cuts}} cuts."
+alt = "The text of a script of nine lines, twice. On the left {{ex.silent}} letters and line ends stand on orange ground: a cut after them left the script unfinished with no error. One of them turns the command rm -rf $HOME/.tool/old into rm -rf $HOME. {{ex.told}} stand on grey: unfinished, with an error. On the right the same lines stand between braces, and every letter is on grey ground, nothing had run, up to the closing brace, after which all is done."

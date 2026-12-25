@@ -1,0 +1,26 @@
+{
+ "sh": {
+  "scripts": 23,
+  "cuts": 30681,
+  "ran_differs": 0,
+  "error_differs": 0,
+  "any_differs": 0,
+  "number_differs": 0,
+  "by_the_test": 0,
+  "with_error": 30635,
+  "something_ran": 42,
+  "scripts_with_a_difference": 0
+ },
+ "bash": {
+  "scripts": 37,
+  "cuts": 38197,
+  "ran_differs": 0,
+  "error_differs": 0,
+  "any_differs": 0,
+  "number_differs": 0,
+  "by_the_test": 0,
+  "with_error": 38123,
+  "something_ran": 70,
+  "scripts_with_a_difference": 0
+ }
+}

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# The one command of the kit. `./paper all example` on a clean checkout installs the pinned tools into this
+# folder, runs the analysis, checks everything and builds the PDF and the web page.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+export UV_PROJECT_ENVIRONMENT="$PWD/.venv" UV_LINK_MODE=copy PYTHONDONTWRITEBYTECODE=1
+unset PYTHONPATH VIRTUAL_ENV || true
+if [[ ! -f .tools/ok || .tools/ok -ot tools.lock || ! -x .venv/bin/python || "${1:-}" == setup ]]; then
+  ./tools/setup.sh
+fi
+[[ "${1:-}" == setup ]] && exit 0
+if [[ "${1:-}" == test ]]; then shift; exec .venv/bin/python -m pytest -q -p no:cacheprovider "$@"; fi
+exec .venv/bin/python -m kit.cli "$@"

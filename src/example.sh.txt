@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+new=$(mktemp -d)
+curl -fsSL example.org/t.tgz -o $new/t.tgz
+tar -xzf $new/t.tgz -C $new
+mkdir -p $HOME/.tool
+rm -rf $HOME/.tool/old
+mv $new/tool $HOME/.tool/now
+echo "The tool is ready."

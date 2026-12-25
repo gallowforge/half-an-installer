@@ -1,0 +1,29 @@
+title = "Half an Installer"
+short = "Half an Installer"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2026-12-25
+status = "Preprint, not peer reviewed"
+series = "Measurement papers"
+lede = "A script piped from curl into a shell runs while it arrives. If the download stops early, {{silent:kn}} scripts that popular READMEs hand to a shell can be left unfinished with no error; by a narrow rule, {{narrow.count}}. A brace before the script and one after it closes the gap."
+lede_holds = "silent.v > 0 and narrow.v > 0"
+keywords = ["shell scripts", "software installation", "partial failure", "curl", "measurement"]
+causal_design = false
+max_pages = 6
+
+[opening]
+figure = "bars"
+number = "silent:kn"
+
+[print]
+figure_on_page_one = true
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["data/cuts.json", "data/sample.json", "data/unfinished.json", "data/unfinished-old.json", "data/parse.json", "data/first-run.json", "data/review.json", "data/validation.json", "data/validation-braces.json", "data/validation-function.json", "data/validation-string.json", "data/loopback.json", "data/noexec.json", "data/refuse.json", "data/example.json", "data/example-model.json"]

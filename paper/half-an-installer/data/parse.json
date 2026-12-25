@@ -1,0 +1,37 @@
+{
+ "scripts": 495,
+ "hash_bang": 487,
+ "crlf": 0,
+ "told_bash": 322,
+ "dash_refuses": 189,
+ "braced_refused": 0,
+ "extglob_or_alias": 4,
+ "own": {
+  "extglob": [
+   [
+    "M1"
+   ],
+   0
+  ],
+  "extglob_in_braces": [
+   [],
+   2
+  ],
+  "alias": [
+   [
+    "M1"
+   ],
+   0
+  ],
+  "alias_in_braces": [
+   [],
+   127
+  ],
+  "bash_text_in_dash": [
+   [
+    "M1"
+   ],
+   2
+  ]
+ }
+}

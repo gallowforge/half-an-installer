@@ -1,0 +1,4 @@
+# name  sha256  path-in-archive  url
+typst a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c typst-x86_64-unknown-linux-musl/typst https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz
+pandoc b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac pandoc-3.15/bin/pandoc https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz
+tectonic 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7 tectonic https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-musl.tar.gz

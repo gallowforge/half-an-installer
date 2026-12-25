@@ -1,0 +1,14 @@
+# made by the commands of the README
+/out/
+/tools/
+/data/raw/
+/data/scripts/
+/data/cuts/
+/data/noexec.jsonl
+/for-the-projects/
+__pycache__/
+.pytest_cache/
+paper-kit/.venv/
+paper-kit/.tools/
+paper-kit/.work/
+paper-kit/out/

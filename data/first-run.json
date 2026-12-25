@@ -1,0 +1,24 @@
+{
+ "what": "the numbers of the first counted run (25 December 2026, 18:25Z), before the faults of the model were repaired",
+ "values": {
+  "silent.count": 309,
+  "told.count": 14,
+  "safe.count": 171,
+  "strict.count": 280,
+  "p1.value": 0.6255060729,
+  "p2.value": 0.2454176378,
+  "p3.value": 0.4048582996,
+  "p4.value": 0.3016194332,
+  "changed.count": 149,
+  "changed.path.count": 147,
+  "changed.rm.count": 68,
+  "habit.function.half.count": 64,
+  "habit.function.silent.count": 50,
+  "habit.none.half.count": 256,
+  "habit.none.silent.count": 256,
+  "mean.told_cuts": 0.2356033768,
+  "mean.silent_cuts": 0.04321147638,
+  "mean.quiet_part": 0.2454176378,
+  "ran.silent.count": 375
+ }
+}

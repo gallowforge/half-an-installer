@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$TITLE$ · $AUTHOR$</title>
+<meta name="description" content="$LEDE$">
+<meta name="author" content="$AUTHOR$">
+$ROBOTS$$SOCIAL$<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07090c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,$FAVICON$">
+<script>(function(){try{var t=localStorage.getItem("portfolio:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}document.documentElement.classList.add("js")})()</script>
+<style>$FONTS$
+$CSS$</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="$HOME$" aria-label="$AUTHOR$, home page">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M6.6 14.2H59.8V25.8H27.6Z"/><path d="M30.2 33.2H49.8L59 49.8H21Z"/></svg>
+      <span class="brand-name">$AUTHOR$</span>
+      <span class="brand-role">$ROLE$</span>
+    </a>
+    <div class="theme-seg" role="radiogroup" aria-label="Theme">
+      <button type="button" role="radio" aria-checked="true" data-mode="system" aria-label="System theme" title="System theme: follows your device"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="2.6" width="12.4" height="8.4" rx="1.4"/><path d="M5.6 13.6h4.8M8 11v2.6"/></svg></button>
+      <button type="button" role="radio" aria-checked="false" data-mode="light" aria-label="Light theme" title="Light theme"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button>
+      <button type="button" role="radio" aria-checked="false" data-mode="dark" aria-label="Dark theme" title="Dark theme"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.8 9.1A6 6 0 1 1 6.9 2.2a4.7 4.7 0 0 0 6.9 6.9z"/></svg></button>
+    </div>
+    <nav aria-label="Site"><a href="$HOME$writing/">Writing</a><a class="cta" href="$PDF$">PDF</a></nav>
+  </div>
+  $STATUS$
+  <div class="read" aria-hidden="true"><i></i></div>
+</header>
+<main id="main">
+<article>
+  <header class="wrap post-head">
+    <p class="sect-no">$SERIES$</p>
+    <h1>$TITLE$</h1>
+    $HEADLEDE$
+  </header>
+  $OPENING$
+  <div class="wrap">
+    <div class="post-grid">
+      <aside class="post-side" aria-label="About this paper">
+        <p class="kicker toc-h">Contents</p>
+        <nav class="toc" aria-label="Contents">$TOC$</nav>
+        <a class="btn" href="$PDF$">Print version, $PAGES$ pages <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        <dl class="facts">
+          <div><dt>Written by</dt><dd><a href="$HOME$" rel="author">$AUTHOR$</a></dd></div>
+          <div><dt>Date</dt><dd><time datetime="$DATE$">$DATELONG$</time></dd></div>
+          <div class="full"><dt>Checked by the build</dt><dd>$PASSED$
+            <label class="show"><input type="checkbox" id="marks"> Mark every number that comes from the data</label></dd></div>
+        </dl>
+      </aside>
+      <div class="prose">
+<section class="abstract" aria-labelledby="abstract"><h2 id="abstract">Abstract</h2>
+$ABSTRACT$</section>
+$BODY$
+<p class="build">$BUILD$</p>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="foot"><div class="wrap foot-in"><span>$FOOT$</span><span>No trackers, no cookies, nothing fetched from anywhere else.</span></div></footer>
+<script>$JS$</script>
+</body>
+</html>

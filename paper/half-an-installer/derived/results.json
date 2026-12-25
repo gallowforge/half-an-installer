@@ -1,0 +1,1690 @@
+{
+ "values": {
+  "addresses": {
+   "v": 566,
+   "dp": 0,
+   "unit": "",
+   "says": "addresses fetched"
+  },
+  "alt.bash.quiet": {
+   "v": 0.2314875407,
+   "dp": 1,
+   "unit": "pct",
+   "says": "share without an error; choice: bash"
+  },
+  "alt.bash.silent": {
+   "v": 0.6024340771,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with a silent cut; choice: bash"
+  },
+  "alt.family.quiet": {
+   "v": 0.2390324995,
+   "dp": 1,
+   "unit": "pct",
+   "says": "share without an error; choice: family"
+  },
+  "alt.family.silent": {
+   "v": 0.6052060738,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with a silent cut; choice: family"
+  },
+  "alt.hi": {
+   "v": 0.6119096509,
+   "dp": 0,
+   "unit": "pct",
+   "says": "largest"
+  },
+  "alt.lo": {
+   "v": 0.5587044534,
+   "dp": 0,
+   "unit": "pct",
+   "says": "smallest share of scripts with a silent cut over the other choices"
+  },
+  "alt.narrow.hi": {
+   "v": 0.3737166324,
+   "dp": 0,
+   "unit": "pct",
+   "says": "narrow reading: largest"
+  },
+  "alt.narrow.lo": {
+   "v": 0.3582995951,
+   "dp": 0,
+   "unit": "pct",
+   "says": "narrow reading: smallest share over the other choices"
+  },
+  "alt.strict.quiet": {
+   "v": 0.1347604755,
+   "dp": 1,
+   "unit": "pct",
+   "says": "share without an error; choice: strict"
+  },
+  "alt.strict.silent": {
+   "v": 0.5587044534,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with a silent cut; choice: strict"
+  },
+  "alt.wide.quiet": {
+   "v": 0.173801378,
+   "dp": 1,
+   "unit": "pct",
+   "says": "share without an error; choice: wide"
+  },
+  "alt.wide.silent": {
+   "v": 0.7550607287,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with a silent cut; choice: wide"
+  },
+  "alt.without.quiet": {
+   "v": 0.2307160695,
+   "dp": 1,
+   "unit": "pct",
+   "says": "share without an error; choice: without"
+  },
+  "alt.without.silent": {
+   "v": 0.6119096509,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with a silent cut; choice: without"
+  },
+  "both": {
+   "v": 0.3582995951,
+   "dp": 0,
+   "unit": "pct",
+   "says": "the narrow reading, with every command whose words were cut failing",
+   "k": 177,
+   "n": 494
+  },
+  "both.count": {
+   "v": 177,
+   "dp": 0,
+   "unit": "",
+   "says": "the narrow reading, with every command whose words were cut failing"
+  },
+  "braced.refused": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that their shell reads as they are and refuses in braces"
+  },
+  "bytes.half": {
+   "v": 5398045,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts that leave it unfinished, all scripts together"
+  },
+  "changed": {
+   "v": 0.3016194332,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts in which a cut changes the words of a command that changes files, and it runs",
+   "k": 149,
+   "n": 494
+  },
+  "changed.count": {
+   "v": 149,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts in which a cut changes the words of a command that changes files, and it runs"
+  },
+  "changed.cuts": {
+   "v": 2795,
+   "dp": 0,
+   "unit": "",
+   "says": "such cuts"
+  },
+  "changed.path": {
+   "v": 0.2975708502,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of them with a shorter last word",
+   "k": 147,
+   "n": 494
+  },
+  "changed.path.count": {
+   "v": 147,
+   "dp": 0,
+   "unit": "",
+   "says": "of them with a shorter last word"
+  },
+  "changed.rm": {
+   "v": 0.1376518219,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts in which a cut shortens the path of an rm",
+   "k": 68,
+   "n": 494
+  },
+  "changed.rm.count": {
+   "v": 68,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts in which a cut shortens the path of an rm"
+  },
+  "commands": {
+   "v": 993,
+   "dp": 0,
+   "unit": "",
+   "says": "such commands"
+  },
+  "cuts": {
+   "v": 12892627,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts, one after every byte but the last"
+  },
+  "dash": {
+   "v": 0.5869565217,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts meant for bash that dash cannot read to the end",
+   "k": 189,
+   "n": 322
+  },
+  "dash.count": {
+   "v": 189,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts meant for bash that dash cannot read to the end"
+  },
+  "dash.part": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "1 if dash ran the first line of a small bash script and then stopped at the line it cannot read"
+  },
+  "distinct": {
+   "v": 495,
+   "dp": 0,
+   "unit": "",
+   "says": "distinct scripts before the parser"
+  },
+  "ex.braces.half": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of the wrapped example that leave it unfinished"
+  },
+  "ex.bytes": {
+   "v": 204,
+   "dp": 0,
+   "unit": "",
+   "says": "bytes of the example"
+  },
+  "ex.cuts": {
+   "v": 410,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of the example, both versions"
+  },
+  "ex.differ": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of the example after which dash and bash left anything different"
+  },
+  "ex.gone": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "such cuts"
+  },
+  "ex.k": {
+   "v": 138,
+   "dp": 0,
+   "unit": "",
+   "says": "the first cut after which the home folder of the example is gone and the status is 0"
+  },
+  "ex.out": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of the example that do not lie between the two readings of the model"
+  },
+  "ex.silent": {
+   "v": 49,
+   "dp": 0,
+   "unit": "",
+   "says": "silent cuts of the example"
+  },
+  "ex.told": {
+   "v": 57,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of the example that leave it unfinished, with an error"
+  },
+  "ext.breaks": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "1 if extglob and an alias, set inside the braces, break our small scripts, and only there"
+  },
+  "extglob": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that switch extglob on or set an alias"
+  },
+  "families": {
+   "v": 461,
+   "dp": 0,
+   "unit": "",
+   "says": "families"
+  },
+  "families.largest": {
+   "v": 7,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts in the largest family"
+  },
+  "first.changed": {
+   "v": 149,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: changed"
+  },
+  "first.function": {
+   "v": 64,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: scripts of the function shape that some cut leaves unfinished"
+  },
+  "first.p2": {
+   "v": 0.2454176378,
+   "dp": 1,
+   "unit": "pct",
+   "says": "first counted run: prediction 2"
+  },
+  "first.safe": {
+   "v": 171,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: safe"
+  },
+  "first.silent": {
+   "v": 309,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: silent"
+  },
+  "first.strict": {
+   "v": 280,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: strict"
+  },
+  "first.told": {
+   "v": 14,
+   "dp": 0,
+   "unit": "",
+   "says": "first counted run: told"
+  },
+  "forms.pipe": {
+   "v": 0.804632427,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commands that use a pipe",
+   "k": 799,
+   "n": 993
+  },
+  "forms.pipe.count": {
+   "v": 799,
+   "dp": 0,
+   "unit": "",
+   "says": "commands that use a pipe"
+  },
+  "forms.string": {
+   "v": 0.0664652568,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commands of the form sh -c \"$(curl)\"",
+   "k": 66,
+   "n": 993
+  },
+  "forms.string.count": {
+   "v": 66,
+   "dp": 0,
+   "unit": "",
+   "says": "commands of the form sh -c \"$(curl)\""
+  },
+  "habit.braces": {
+   "v": 14,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts with the shape braces"
+  },
+  "habit.braces.cuts": {
+   "v": 0.0,
+   "dp": 2,
+   "unit": "pct",
+   "says": "braces: mean share of cuts that leave it unfinished"
+  },
+  "habit.braces.half": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "braces: left unfinished by some cut",
+   "k": 0,
+   "n": 14
+  },
+  "habit.braces.half.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "braces: left unfinished by some cut"
+  },
+  "habit.braces.narrow": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "braces: silent cut in the narrow reading",
+   "k": 0,
+   "n": 14
+  },
+  "habit.braces.narrow.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "braces: silent cut in the narrow reading"
+  },
+  "habit.braces.one": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "braces: at least 1% of the cuts leave it unfinished",
+   "k": 0,
+   "n": 14
+  },
+  "habit.braces.one.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "braces: at least 1% of the cuts leave it unfinished"
+  },
+  "habit.braces.quiet": {
+   "v": 0.0,
+   "dp": 1,
+   "unit": "pct",
+   "says": "braces: mean share of silent cuts"
+  },
+  "habit.braces.share": {
+   "v": 0.02834008097,
+   "dp": 0,
+   "unit": "pct",
+   "says": "share of scripts with the shape braces",
+   "k": 14,
+   "n": 494
+  },
+  "habit.braces.share.count": {
+   "v": 14,
+   "dp": 0,
+   "unit": "",
+   "says": "share of scripts with the shape braces"
+  },
+  "habit.braces.silent": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "braces: silent cut",
+   "k": 0,
+   "n": 14
+  },
+  "habit.braces.silent.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "braces: silent cut"
+  },
+  "habit.function": {
+   "v": 186,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts with the shape function"
+  },
+  "habit.function.cuts": {
+   "v": 0.06959522771,
+   "dp": 2,
+   "unit": "pct",
+   "says": "function: mean share of cuts that leave it unfinished"
+  },
+  "habit.function.half": {
+   "v": 0.2365591398,
+   "dp": 0,
+   "unit": "pct",
+   "says": "function: left unfinished by some cut",
+   "k": 44,
+   "n": 186
+  },
+  "habit.function.half.count": {
+   "v": 44,
+   "dp": 0,
+   "unit": "",
+   "says": "function: left unfinished by some cut"
+  },
+  "habit.function.narrow": {
+   "v": 0.06451612903,
+   "dp": 0,
+   "unit": "pct",
+   "says": "function: silent cut in the narrow reading",
+   "k": 12,
+   "n": 186
+  },
+  "habit.function.narrow.count": {
+   "v": 12,
+   "dp": 0,
+   "unit": "",
+   "says": "function: silent cut in the narrow reading"
+  },
+  "habit.function.one": {
+   "v": 0.1021505376,
+   "dp": 0,
+   "unit": "pct",
+   "says": "function: at least 1% of the cuts leave it unfinished",
+   "k": 19,
+   "n": 186
+  },
+  "habit.function.one.count": {
+   "v": 19,
+   "dp": 0,
+   "unit": "",
+   "says": "function: at least 1% of the cuts leave it unfinished"
+  },
+  "habit.function.quiet": {
+   "v": 0.001900341699,
+   "dp": 1,
+   "unit": "pct",
+   "says": "function: mean share of silent cuts"
+  },
+  "habit.function.share": {
+   "v": 0.3765182186,
+   "dp": 0,
+   "unit": "pct",
+   "says": "share of scripts with the shape function",
+   "k": 186,
+   "n": 494
+  },
+  "habit.function.share.count": {
+   "v": 186,
+   "dp": 0,
+   "unit": "",
+   "says": "share of scripts with the shape function"
+  },
+  "habit.function.silent": {
+   "v": 0.2365591398,
+   "dp": 0,
+   "unit": "pct",
+   "says": "function: silent cut",
+   "k": 44,
+   "n": 186
+  },
+  "habit.function.silent.count": {
+   "v": 44,
+   "dp": 0,
+   "unit": "",
+   "says": "function: silent cut"
+  },
+  "habit.none": {
+   "v": 294,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts with the shape none"
+  },
+  "habit.none.cuts": {
+   "v": 0.4243774178,
+   "dp": 2,
+   "unit": "pct",
+   "says": "none: mean share of cuts that leave it unfinished"
+  },
+  "habit.none.half": {
+   "v": 0.8639455782,
+   "dp": 0,
+   "unit": "pct",
+   "says": "none: left unfinished by some cut",
+   "k": 254,
+   "n": 294
+  },
+  "habit.none.half.count": {
+   "v": 254,
+   "dp": 0,
+   "unit": "",
+   "says": "none: left unfinished by some cut"
+  },
+  "habit.none.narrow": {
+   "v": 0.5782312925,
+   "dp": 0,
+   "unit": "pct",
+   "says": "none: silent cut in the narrow reading",
+   "k": 170,
+   "n": 294
+  },
+  "habit.none.narrow.count": {
+   "v": 170,
+   "dp": 0,
+   "unit": "",
+   "says": "none: silent cut in the narrow reading"
+  },
+  "habit.none.one": {
+   "v": 0.843537415,
+   "dp": 0,
+   "unit": "pct",
+   "says": "none: at least 1% of the cuts leave it unfinished",
+   "k": 248,
+   "n": 294
+  },
+  "habit.none.one.count": {
+   "v": 248,
+   "dp": 0,
+   "unit": "",
+   "says": "none: at least 1% of the cuts leave it unfinished"
+  },
+  "habit.none.quiet": {
+   "v": 0.07161536702,
+   "dp": 1,
+   "unit": "pct",
+   "says": "none: mean share of silent cuts"
+  },
+  "habit.none.share": {
+   "v": 0.5951417004,
+   "dp": 0,
+   "unit": "pct",
+   "says": "share of scripts with the shape none",
+   "k": 294,
+   "n": 494
+  },
+  "habit.none.share.count": {
+   "v": 294,
+   "dp": 0,
+   "unit": "",
+   "says": "share of scripts with the shape none"
+  },
+  "habit.none.silent": {
+   "v": 0.8639455782,
+   "dp": 0,
+   "unit": "pct",
+   "says": "none: silent cut",
+   "k": 254,
+   "n": 294
+  },
+  "habit.none.silent.count": {
+   "v": 254,
+   "dp": 0,
+   "unit": "",
+   "says": "none: silent cut"
+  },
+  "half": {
+   "v": 0.6032388664,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that some cut leaves unfinished",
+   "k": 298,
+   "n": 494
+  },
+  "half.count": {
+   "v": 298,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that some cut leaves unfinished"
+  },
+  "hashbang": {
+   "v": 0.9838383838,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that begin with a #! line",
+   "k": 487,
+   "n": 495
+  },
+  "hashbang.count": {
+   "v": 487,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that begin with a #! line"
+  },
+  "hides": {
+   "v": 0.143001007,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commands whose options keep the message of the download back: curl -s without -S, wget -q",
+   "k": 142,
+   "n": 993
+  },
+  "hides.count": {
+   "v": 142,
+   "dp": 0,
+   "unit": "",
+   "says": "commands whose options keep the message of the download back: curl -s without -S, wget -q"
+  },
+  "hides.curl": {
+   "v": 0.112407211,
+   "dp": 0,
+   "unit": "pct",
+   "says": "commands with curl whose options keep its message back: -s without -S",
+   "k": 106,
+   "n": 943
+  },
+  "hides.curl.count": {
+   "v": 106,
+   "dp": 0,
+   "unit": "",
+   "says": "commands with curl whose options keep its message back: -s without -S"
+  },
+  "http2": {
+   "v": 0.9777327935,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts served over HTTP/2",
+   "k": 483,
+   "n": 494
+  },
+  "http2.count": {
+   "v": 483,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts served over HTTP/2"
+  },
+  "loop.braces.n": {
+   "v": 48,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.braces.none": {
+   "v": 16,
+   "dp": 0,
+   "unit": "",
+   "says": "of them without a length"
+  },
+  "loop.braces.ran": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "script in braces, cut: tries in which a part ran"
+  },
+  "loop.file.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.file.chunked.ran": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "file, chunked: tries in which a part ran"
+  },
+  "loop.file.chunked.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.file.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.file.length.ran": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "file, length: tries in which a part ran"
+  },
+  "loop.file.length.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.file.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.file.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "file, none: tries in which a part ran"
+  },
+  "loop.file.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.lengths": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "different lengths that arrived over TLS"
+  },
+  "loop.open": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "long text: a command ran while the connection was still open"
+  },
+  "loop.open.short": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "short text: the same"
+  },
+  "loop.pipe.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipe.chunked.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipe, chunked: tries in which a part ran"
+  },
+  "loop.pipe.chunked.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.pipe.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipe.length.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipe, length: tries in which a part ran"
+  },
+  "loop.pipe.length.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.pipe.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipe.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipe, none: tries in which a part ran"
+  },
+  "loop.pipe.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.pipefail.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipefail.chunked.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipefail, chunked: tries in which a part ran"
+  },
+  "loop.pipefail.chunked.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.pipefail.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipefail.length.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipefail, length: tries in which a part ran"
+  },
+  "loop.pipefail.length.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.pipefail.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.pipefail.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "pipefail, none: tries in which a part ran"
+  },
+  "loop.pipefail.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.quiet": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "with curl -sL: a message after an early close"
+  },
+  "loop.records": {
+   "v": 43,
+   "dp": 0,
+   "unit": "",
+   "says": "places at which the encrypted stream was cut"
+  },
+  "loop.string.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.string.chunked.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "string, chunked: tries in which a part ran"
+  },
+  "loop.string.chunked.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.string.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.string.length.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "string, length: tries in which a part ran"
+  },
+  "loop.string.length.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.string.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.string.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "string, none: tries in which a part ran"
+  },
+  "loop.string.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.subst.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.subst.chunked.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "subst, chunked: tries in which a part ran"
+  },
+  "loop.subst.chunked.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.subst.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.subst.length.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "subst, length: tries in which a part ran"
+  },
+  "loop.subst.length.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.subst.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.subst.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "subst, none: tries in which a part ran"
+  },
+  "loop.subst.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.variable.chunked.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.variable.chunked.ran": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "variable, chunked: tries in which a part ran"
+  },
+  "loop.variable.chunked.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.variable.length.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.variable.length.ran": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "variable, length: tries in which a part ran"
+  },
+  "loop.variable.length.zero": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.variable.none.n": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries"
+  },
+  "loop.variable.none.ran": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "variable, none: tries in which a part ran"
+  },
+  "loop.variable.none.zero": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "tries that ended with 0"
+  },
+  "loop.whole": {
+   "v": 12,
+   "dp": 0,
+   "unit": "",
+   "says": "control: whole downloads that ran whole"
+  },
+  "loop.whole.n": {
+   "v": 12,
+   "dp": 0,
+   "unit": "",
+   "says": "controls"
+  },
+  "loop.word": {
+   "v": 127,
+   "dp": 0,
+   "unit": "",
+   "says": "status of the pipe when the cut lies inside the name of a command"
+  },
+  "mcuts": {
+   "v": 12.892627,
+   "dp": 1,
+   "unit": "",
+   "says": "cuts in millions"
+  },
+  "mean.calm": {
+   "v": 0.7212314308,
+   "dp": 1,
+   "unit": "pct",
+   "says": "mean share of cuts with nothing begun or all done"
+  },
+  "mean.quiet_part": {
+   "v": 0.2307160695,
+   "dp": 1,
+   "unit": "pct",
+   "says": "of the cuts that leave a script unfinished, the share without an error, mean over the scripts that have any"
+  },
+  "mean.silent_cuts": {
+   "v": 0.04333680458,
+   "dp": 1,
+   "unit": "pct",
+   "says": "mean share of cuts that leave a script unfinished without an error"
+  },
+  "mean.told_cuts": {
+   "v": 0.2354317646,
+   "dp": 1,
+   "unit": "pct",
+   "says": "mean share of cuts that leave a script unfinished with an error"
+  },
+  "median.bytes": {
+   "v": 10073.5,
+   "dp": 0,
+   "unit": "",
+   "says": "median size in bytes"
+  },
+  "most": {
+   "v": 0.2975708502,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that more than half of all cuts leave unfinished",
+   "k": 147,
+   "n": 494
+  },
+  "most.count": {
+   "v": 147,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that more than half of all cuts leave unfinished"
+  },
+  "n": {
+   "v": 494,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts counted"
+  },
+  "names": {
+   "v": 0.09311740891,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts in which a cut turns the definition of one function into a call of another",
+   "k": 46,
+   "n": 494
+  },
+  "names.count": {
+   "v": 46,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts in which a cut turns the definition of one function into a call of another"
+  },
+  "narrow": {
+   "v": 0.3684210526,
+   "dp": 0,
+   "unit": "pct",
+   "says": "narrow reading: scripts with a cut after which something lasting is in place, something lasting is missing, and there is no error",
+   "k": 182,
+   "n": 494
+  },
+  "narrow.count": {
+   "v": 182,
+   "dp": 0,
+   "unit": "",
+   "says": "narrow reading: scripts with a cut after which something lasting is in place, something lasting is missing, and there is no error"
+  },
+  "narrow.outside": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts silent in the narrow reading and not in the plan's"
+  },
+  "narrow.silent_cuts": {
+   "v": 0.01765568098,
+   "dp": 1,
+   "unit": "pct",
+   "says": "narrow reading: mean share of silent cuts"
+  },
+  "nolength": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts served over HTTP/1.1 with neither a length nor chunks",
+   "k": 0,
+   "n": 494
+  },
+  "nolength.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts served over HTTP/1.1 with neither a length nor chunks"
+  },
+  "nx.cuts": {
+   "v": 29580,
+   "dp": 0,
+   "unit": "",
+   "says": "random cuts of the real texts, parsed by the real shells without running"
+  },
+  "nx.differ": {
+   "v": 10,
+   "dp": 0,
+   "unit": "",
+   "says": "differences there"
+  },
+  "nx.here": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "of them: inside a here-document that fails only when it runs"
+  },
+  "nx.in": {
+   "v": 7,
+   "dp": 0,
+   "unit": "",
+   "says": "of them: the letters in, an unknown command for the model and a syntax error for the shell"
+  },
+  "nx.other": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "of them: real errors of the model"
+  },
+  "nx.refused": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "real texts that the shell itself refuses when whole"
+  },
+  "one": {
+   "v": 0.4433198381,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts in which at least 1% of the cuts are silent",
+   "k": 219,
+   "n": 494
+  },
+  "one.count": {
+   "v": 219,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts in which at least 1% of the cuts are silent"
+  },
+  "open.half": {
+   "v": 0.4621197087,
+   "dp": 0,
+   "unit": "pct",
+   "says": "mean share of cuts that leave it unfinished, in the scripts with a silent cut"
+  },
+  "open.silent": {
+   "v": 0.07184020624,
+   "dp": 1,
+   "unit": "pct",
+   "says": "mean share of silent cuts in the scripts that have any"
+  },
+  "out.other": {
+   "v": 30,
+   "dp": 0,
+   "unit": "",
+   "says": "addresses that gave no sh or bash script"
+  },
+  "out.pilot": {
+   "v": 22,
+   "dp": 0,
+   "unit": "",
+   "says": "looked at in the pilot"
+  },
+  "out.variable": {
+   "v": 30,
+   "dp": 0,
+   "unit": "",
+   "says": "commands without a fixed address"
+  },
+  "own.read": {
+   "v": 20,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts of the narrow reading that we read"
+  },
+  "own.weak": {
+   "v": 4,
+   "dp": 0,
+   "unit": "",
+   "says": "of them with a cut that is weaker than the rule wants"
+  },
+  "p1.held": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "prediction p1: 1 if it held"
+  },
+  "p1.value": {
+   "v": 0.6032388664,
+   "dp": 0,
+   "unit": "pct",
+   "says": "prediction p1: the number"
+  },
+  "p2.held": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "prediction p2: 1 if it held"
+  },
+  "p2.value": {
+   "v": 0.2307160695,
+   "dp": 1,
+   "unit": "pct",
+   "says": "prediction p2: the number"
+  },
+  "p3.held": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "prediction p3: 1 if it held"
+  },
+  "p3.value": {
+   "v": 0.4048582996,
+   "dp": 0,
+   "unit": "pct",
+   "says": "prediction p3: the number"
+  },
+  "p4.held": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "prediction p4: 1 if it held"
+  },
+  "p4.value": {
+   "v": 0.3016194332,
+   "dp": 0,
+   "unit": "pct",
+   "says": "prediction p4: the number"
+  },
+  "quiet.nothing": {
+   "v": 0.09928878076,
+   "dp": 1,
+   "unit": "pct",
+   "says": "mean share of cuts with nothing begun and no error"
+  },
+  "ran.silent": {
+   "v": 0.7550607287,
+   "dp": 0,
+   "unit": "pct",
+   "says": "the wider reading, printing and asking count too: scripts with a silent cut",
+   "k": 373,
+   "n": 494
+  },
+  "ran.silent.count": {
+   "v": 373,
+   "dp": 0,
+   "unit": "",
+   "says": "the wider reading, printing and asking count too: scripts with a silent cut"
+  },
+  "readmes": {
+   "v": 9928,
+   "dp": 0,
+   "unit": "",
+   "says": "of them with a README"
+  },
+  "record": {
+   "v": 0.6801619433,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that fit one TLS record of 16,384 bytes",
+   "k": 336,
+   "n": 494
+  },
+  "record.count": {
+   "v": 336,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that fit one TLS record of 16,384 bytes"
+  },
+  "refuse.n": {
+   "v": 77,
+   "dp": 0,
+   "unit": "",
+   "says": "command lines given to the real programs, to see which words they refuse"
+  },
+  "refused": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "refused by the parser"
+  },
+  "repos": {
+   "v": 10000,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories looked at"
+  },
+  "review.none": {
+   "v": 8,
+   "dp": 0,
+   "unit": "",
+   "says": "of them without a cut that the reader accepts"
+  },
+  "review.read": {
+   "v": 30,
+   "dp": 0,
+   "unit": "",
+   "says": "silent scripts of the first run that the reader of the review read"
+  },
+  "safe": {
+   "v": 0.3967611336,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that no cut leaves unfinished",
+   "k": 196,
+   "n": 494
+  },
+  "safe.count": {
+   "v": 196,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that no cut leaves unfinished"
+  },
+  "shape": {
+   "v": 0.4048582996,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts protected by their shape",
+   "k": 200,
+   "n": 494
+  },
+  "shape.count": {
+   "v": 200,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts protected by their shape"
+  },
+  "silent": {
+   "v": 0.6032388664,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts with at least one cut that leaves a begun installation and no error",
+   "k": 298,
+   "n": 494
+  },
+  "silent.count": {
+   "v": 298,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts with at least one cut that leaves a begun installation and no error"
+  },
+  "stars": {
+   "v": 3954,
+   "dp": 0,
+   "unit": "",
+   "says": "stars of the last repository"
+  },
+  "strict": {
+   "v": 0.5587044534,
+   "dp": 0,
+   "unit": "pct",
+   "says": "strict reading: a command with changed words always fails; scripts with a silent cut",
+   "k": 276,
+   "n": 494
+  },
+  "strict.count": {
+   "v": 276,
+   "dp": 0,
+   "unit": "",
+   "says": "strict reading: a command with changed words always fails; scripts with a silent cut"
+  },
+  "strict.silent_cuts": {
+   "v": 0.03490718349,
+   "dp": 1,
+   "unit": "pct",
+   "says": "strict reading: mean share of silent cuts"
+  },
+  "told": {
+   "v": 0.0,
+   "dp": 0,
+   "unit": "pct",
+   "says": "scripts that can be left unfinished, but always with an error",
+   "k": 0,
+   "n": 494
+  },
+  "told.count": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that can be left unfinished, but always with an error"
+  },
+  "un.cuts": {
+   "v": 422481,
+   "dp": 0,
+   "unit": "",
+   "says": "their cuts in real shells"
+  },
+  "un.differ": {
+   "v": 47,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts in which model and shell disagree whether the script is unfinished"
+  },
+  "un.old.cuts": {
+   "v": 422481,
+   "dp": 0,
+   "unit": "",
+   "says": "their cuts in real shells"
+  },
+  "un.old.differ": {
+   "v": 3732,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts in which model and shell disagree whether the script is unfinished"
+  },
+  "un.old.scripts": {
+   "v": 472,
+   "dp": 0,
+   "unit": "",
+   "says": "marker scripts in which every branch is taken"
+  },
+  "un.old.silent": {
+   "v": 2530,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts in which they disagree whether it is unfinished without an error"
+  },
+  "un.old.test": {
+   "v": 84,
+   "dp": 0,
+   "unit": "",
+   "says": "of the silent ones: the script ends with a test that fails"
+  },
+  "un.scripts": {
+   "v": 472,
+   "dp": 0,
+   "unit": "",
+   "says": "marker scripts in which every branch is taken"
+  },
+  "un.silent": {
+   "v": 131,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts in which they disagree whether it is unfinished without an error"
+  },
+  "un.test": {
+   "v": 84,
+   "dp": 0,
+   "unit": "",
+   "says": "of the silent ones: the script ends with a test that fails"
+  },
+  "val.cuts": {
+   "v": 580374,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of marker scripts in real shells"
+  },
+  "val.differ": {
+   "v": 202,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts in which the model and the shell differ"
+  },
+  "val.scripts": {
+   "v": 488,
+   "dp": 0,
+   "unit": "",
+   "says": "marker scripts"
+  },
+  "val.share": {
+   "v": 0.0003480514289,
+   "dp": 2,
+   "unit": "pct",
+   "says": "share of the cuts that differ"
+  },
+  "val.string": {
+   "v": 68636,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of marker scripts given as a string"
+  },
+  "val.string.differ": {
+   "v": 55,
+   "dp": 0,
+   "unit": "",
+   "says": "differences there"
+  },
+  "val.test": {
+   "v": 160,
+   "dp": 0,
+   "unit": "",
+   "says": "of them: the test's own interpreter does not know export in dash"
+  },
+  "val.upper": {
+   "v": 0,
+   "dp": 1,
+   "unit": "",
+   "says": "upper end of a 95% interval for the error, per 100,000 cuts, if cuts were independent"
+  },
+  "val.wrapped": {
+   "v": 138896,
+   "dp": 0,
+   "unit": "",
+   "says": "cuts of wrapped marker scripts"
+  },
+  "val.wrapped.differ": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "differences there"
+  },
+  "wide_only": {
+   "v": 116,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that are silent in the plan's reading only"
+  },
+  "with": {
+   "v": 536,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories whose README hands curl or wget to a shell"
+  },
+  "wrap.braces.bytes": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in braces: cuts that leave it unfinished, all scripts together"
+  },
+  "wrap.braces.cuts": {
+   "v": 0.0,
+   "dp": 2,
+   "unit": "pct",
+   "says": "wrapped in braces: mean share of cuts that leave it unfinished"
+  },
+  "wrap.braces.half": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in braces: still left unfinished by some cut"
+  },
+  "wrap.braces.n": {
+   "v": 494,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that still parse when wrapped: braces"
+  },
+  "wrap.braces.narrow": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in braces: silent in the narrow reading"
+  },
+  "wrap.braces.silent": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in braces: scripts with a silent cut"
+  },
+  "wrap.function.bytes": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in function: cuts that leave it unfinished, all scripts together"
+  },
+  "wrap.function.cuts": {
+   "v": 0.0,
+   "dp": 2,
+   "unit": "pct",
+   "says": "wrapped in function: mean share of cuts that leave it unfinished"
+  },
+  "wrap.function.half": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in function: still left unfinished by some cut"
+  },
+  "wrap.function.n": {
+   "v": 494,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that still parse when wrapped: function"
+  },
+  "wrap.function.narrow": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in function: silent in the narrow reading"
+  },
+  "wrap.function.silent": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "wrapped in function: scripts with a silent cut"
+  },
+  "wrap.lost": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "scripts that do not parse in braces"
+  }
+ }
+}

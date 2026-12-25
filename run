@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# every heavy command goes through this: 3 GB, low priority. What is started inside stays inside the same 3 GB.
+[ -n "${CUT_INSIDE:-}" ] && exec "$@"
+CUT_INSIDE=yes exec systemd-run --user --scope -q -p MemoryMax=3G -p MemorySwapMax=0 nice -n 10 "$@"

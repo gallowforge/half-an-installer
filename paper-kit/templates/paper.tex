@@ -1,0 +1,32 @@
+% The same source as LaTeX, for a venue that wants TeX (arXiv takes TeX first). Written by ./paper latex; do not edit.
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textcomp}
+\usepackage{times}
+\usepackage[width=7in,height=9in,centering,columnsep=0.33in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,xcolor,array,booktabs,longtable,calc,etoolbox,microtype}
+\usepackage{stfloats}
+\usepackage{url}
+\usepackage[hidelinks,pdftitle={$TITLE$},pdfauthor={$AUTHOR$}]{hyperref}
+\urlstyle{same}
+\ifdefined\DeclareUnicodeCharacter\DeclareUnicodeCharacter{2212}{\ensuremath{-}}\fi
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\citeproc}[2]{\hyperlink{#1}{#2}}
+\newcommand{\citeproctext}{}
+\newcommand{\CSLLeftMargin}[1]{#1}
+\newcommand{\CSLRightInline}[1]{#1}
+\newenvironment{CSLReferences}[2]{\begin{list}{}{\setlength{\leftmargin}{1.8em}\setlength{\itemindent}{-1.8em}\setlength{\itemsep}{2pt}\footnotesize\raggedright}\renewcommand{\bibitem}[2][]{\item\hypertarget{##2}{}}}{\end{list}}
+\newcommand{\kitfigure}[5]{%
+  \centering\includegraphics[width=\linewidth]{#1}%
+  \caption{\textbf{#2.} #3. #4}\label{#5}}
+\title{\bfseries $TITLE$}
+\author{$AUTHOR$}
+\date{$DATE$}
+\renewcommand{\topfraction}{.95}\renewcommand{\dbltopfraction}{.95}\renewcommand{\textfraction}{.05}
+\renewcommand{\floatpagefraction}{.8}\renewcommand{\dblfloatpagefraction}{.8}\setcounter{topnumber}{3}\setcounter{dbltopnumber}{3}
+\begin{document}
+\twocolumn[\maketitle\begin{quote}\small $STATUS$$ABSTRACT$\end{quote}\vspace{1em}]
+$BODY$
+\end{document}

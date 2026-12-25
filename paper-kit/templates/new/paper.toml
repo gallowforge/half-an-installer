@@ -1,0 +1,22 @@
+title = "TODO: one plain question or finding"
+short = "TODO: the running head"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2027-01-01            # the date of the paper; builds never read the clock
+status = "Draft, not a result"  # shown on every page and figure; "" only for the finished paper
+series = "Measurement papers"
+lede = "TODO: two sentences for the top of the web page; {{values}} work here"
+keywords = []
+labels_by_model = true       # true: the limits in the abstract must say that a model made the labels
+causal_design = false        # false: words that claim a cause are warned about
+# max_pages = 12
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["data/rows.csv"]   # every file that analysis.py reads

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Everything again from the raw data: the tool, the runs in the sandbox, the counts, the tests, the paper (PDF and web page).
+# With --paper only the paper, from paper/half-an-installer/data (this needs none of the fetched scripts).
+set -eu; cd "$(dirname "$0")"
+if [ "${1:-}" != --paper ]; then
+  ./build.sh
+  ./box /usr/bin/python3 -I /x/src/refuse.py > data/refuse.json &
+  ./box /usr/bin/python3 -I /x/src/loopback.py > data/loopback.json &
+  ./box /usr/bin/python3 -I /x/src/example.py > data/example.json & wait
+  for f in example example-braces; do ./run ./out/cut cuts data/known.txt as-is "" sh:src/$f.sh.txt; done > data/example-model.jsonl
+  python3 -I src/families.py; bash src/run.sh; python3 -I src/release.py
+fi
+[ -x paper-kit/.venv/bin/python ] || paper-kit/paper setup
+K=paper-kit/.venv/bin/python
+./run $K paper/build.py analyse paper/half-an-installer
+[ "${1:-}" = --paper ] || ./check
+./run $K paper/build.py build paper/half-an-installer --strict
+mkdir -p public; cp -r paper-kit/out/half-an-installer/. public/

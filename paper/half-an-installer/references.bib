@@ -1,0 +1,90 @@
+% urldate is the day the source was opened, supports is what it says that it is cited for.
+
+@inproceedings{pillai2014alice,
+  author = {Pillai, Thanumalayan Sankaranarayana and Chidambaram, Vijay and Alagappan, Ramnatthan and Al-Kiswany, Samer and Arpaci-Dusseau, Andrea C. and Arpaci-Dusseau, Remzi H.},
+  title = {{All File Systems Are Not Created Equal: On the Complexity of Crafting Crash-Consistent Applications}},
+  booktitle = {11th USENIX Symposium on Operating Systems Design and Implementation (OSDI 14)},
+  year = {2014},
+  url = {https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-pillai.pdf},
+  urldate = {2026-12-25},
+  supports = {Builds the states that a crash can leave, one for each prefix of the system calls among them, and finds 60 weaknesses in eleven systems.}
+}
+
+@inproceedings{mohan2018crashmonkey,
+  author = {Mohan, Jayashree and Martinez, Ashlie and Ponnapalli, Soujanya and Raju, Pandian and Chidambaram, Vijay},
+  title = {{Finding Crash-Consistency Bugs with Bounded Black-Box Crash Testing}},
+  booktitle = {13th USENIX Symposium on Operating Systems Design and Implementation (OSDI 18)},
+  year = {2018},
+  eprint = {1810.02904},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/1810.02904},
+  urldate = {2026-12-25},
+  supports = {CrashMonkey and ACE: every workload within bounds, crashed after persistence points only, not in the middle of an operation.}
+}
+
+@inproceedings{lazarek2026sash,
+  author = {Lazarek, Lukas and Lamprou, Evangelos and Kapetanakis, George and Zhao, Eric and Zheng, Zhiwen and Greenberg, Michael and Kallas, Konstantinos and Vasilakis, Nikos},
+  title = {{Ahead-of-Time Analysis of Shell Program Effects}},
+  booktitle = {ACM Symposium on Operating Systems Principles (SOSP 26)},
+  year = {2026},
+  doi = {10.1145/3830418.3843861},
+  urldate = {2026-12-25},
+  supports = {SaSh: a static analysis of what a whole shell script does to files, which assumes that commands succeed outside explicit control flow.}
+}
+
+@misc{tournoij2019curl,
+  author = {Tournoij, Martin},
+  title = {{Curl to shell isn't so bad}},
+  year = {2019},
+  url = {https://www.arp242.net/curl-to-sh.html},
+  urldate = {2026-12-25},
+  supports = {The shell may execute half the script after a network error; easily fixable by running in a function; all of the cited examples already do this.}
+}
+
+@misc{forret2025styles,
+  author = {Forret, Peter},
+  title = {{Invocation Styles}},
+  year = {2025},
+  howpublished = {curl | bash, a guide},
+  url = {https://pforret.github.io/curlpipebash/best-practices/invocation/},
+  urldate = {2026-12-25},
+  supports = {Function and brace wrappers protect against partial downloads; says that bash -c with a command substitution eliminates the partial download problem.}
+}
+
+@misc{posix2024sh,
+  author = {{The Open Group}},
+  title = {{sh: shell, the standard command language interpreter (POSIX.1-2024)}},
+  year = {2024},
+  url = {https://pubs.opengroup.org/onlinepubs/9799919799/utilities/sh.html},
+  urldate = {2026-12-25},
+  supports = {A shell that reads commands from standard input shall not read ahead of the command that it runs, so it runs a script as it arrives.}
+}
+
+@misc{rfc9112,
+  author = {Fielding, Roy T. and Nottingham, Mark and Reschke, Julian},
+  title = {{HTTP/1.1}},
+  howpublished = {RFC 9112},
+  year = {2022},
+  doi = {10.17487/RFC9112},
+  urldate = {2026-12-25},
+  supports = {Section 8: a message with a length or chunks that ends early is incomplete; one without either is taken as whole when the connection closes.}
+}
+
+@misc{rfc8446,
+  author = {Rescorla, Eric},
+  title = {{The Transport Layer Security (TLS) Protocol Version 1.3}},
+  howpublished = {RFC 8446},
+  year = {2018},
+  doi = {10.17487/RFC8446},
+  urldate = {2026-12-25},
+  supports = {Section 5: data travels in protected records of at most 2 to the 14 bytes, each checked as a whole.}
+}
+
+@misc{curlman,
+  author = {Stenberg, Daniel and others},
+  title = {{curl: the man page}},
+  year = {2026},
+  url = {https://curl.se/docs/manpage.html},
+  urldate = {2026-12-25},
+  supports = {Exit code 18: partial file, only a part of the file was transferred.}
+}

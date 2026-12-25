@@ -1,0 +1,9 @@
+{
+ "model": "Claude Sonnet 5.6",
+ "read": 30,
+ "none_survives": 8,
+ "own": {
+  "read": 20,
+  "weak": 4
+ }
+}

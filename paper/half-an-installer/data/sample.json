@@ -1,0 +1,35 @@
+{
+ "repositories": 10000,
+ "with_readme": 9928,
+ "commands": 993,
+ "repositories_with": 536,
+ "forms": {
+  "pipe": 799,
+  "string": 66,
+  "subst": 128
+ },
+ "tools": {
+  "curl": 943,
+  "wget": 50
+ },
+ "hides": 142,
+ "hides_curl": 106,
+ "options": 135,
+ "commands_left_out": {
+  "no address in the command": 29,
+  "a variable or a placeholder in the address": 1
+ },
+ "addresses": 566,
+ "addresses_left_out": {
+  "kept": 514,
+  "a web page, no script": 2,
+  "the server answered with an error": 17,
+  "looked at in the pilot": 22,
+  "nothing came back": 7,
+  "binary data": 1,
+  "another shell": 3
+ },
+ "distinct": 495,
+ "refused": 1,
+ "least_stars": 3954
+}

@@ -1,0 +1,12 @@
+[project]
+name = "paper-kit"
+version = "1.0.0"
+description = "One source, two outputs, and checks: the production kit for a series of measurement papers"
+requires-python = "==3.13.*"
+dependencies = ["fonttools==4.62.1", "brotli==1.2.0", "numpy==2.4.4", "pypdf==6.10.0", "pillow==12.2.0"]
+
+[dependency-groups]
+dev = ["pytest==9.0.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

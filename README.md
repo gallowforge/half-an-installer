@@ -1,6 +1,6 @@
 # Half an Installer
 
-`curl … | sh` runs a script while it arrives. If the download stops early, a part has run. We took the scripts that the READMEs of the 10,000 most starred GitHub repositories hand to a shell, 494 distinct ones, and worked out for a cut after **every byte** what the shell has run by then and whether it reports an error. None of them was run. (22 well-known installers that we had read before the plan are not among them.)
+`curl … | sh` runs a script while it arrives. If the download stops early, a part has run. We took the scripts that the READMEs of the 10,000 most starred GitHub repositories hand to a shell, 494 distinct ones, and worked out for a cut after **every byte but the last** what the shell has run by then and whether it reports an error. None of them was run. (22 well-known installers that we had read before the plan are not among them.)
 
 **Read the paper:** [5 pages](public/half-an-installer.pdf). Preprint, not peer reviewed.
 

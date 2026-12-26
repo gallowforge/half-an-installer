@@ -512482,7 +512482,7 @@
    "strong": true
   }
  ],
- "unit": "One line: one of 494 scripts, drawn at the same length. 12,892,627 cuts, one after every byte. Sorted by group, then by the share of cuts that leave the script unfinished.",
+ "unit": "One line: one of 494 scripts, drawn at the same length. 12,892,627 cuts, one after every byte but the last. Sorted by group, then by the share of cuts that leave the script unfinished.",
  "words": {
   "n": "Nothing has begun. The shell reports an error.",
   "q": "Nothing has begun. The shell reports nothing.",

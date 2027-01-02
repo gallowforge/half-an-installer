@@ -13,7 +13,7 @@
 2. **Two lines close the gap:** a `{` before the script and a `}` after it. The shell must then read to the end before it runs anything. If the script begins with a `#!` line, the `{` goes after that line. If the script switches on `extglob` or sets an alias for its own use, test it: that can break inside braces.
 3. If you run someone else's script, save it first: `curl -fsSLo i.sh URL && bash i.sh`, or `sh i.sh` if the project's own line says `sh`.
 
-**The limits.** This is computed from the text of the scripts: it says what *may* happen, not what did. It assumes that commands succeed, and it says nothing about how often a download breaks.
+**The limits.** This is computed from the text of the scripts: it says what *may* happen, not what did. It assumes that commands succeed. It treats every byte but the last as a place where the download can stop. Over HTTPS that is not so: the text arrives in sealed blocks of up to 16,384 bytes, and 198 of the 298 scripts fit into one. The block sizes of the servers were not measured, and nothing here says how often a download breaks.
 
 ## Try it on your own script
 

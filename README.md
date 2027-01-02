@@ -8,7 +8,7 @@
 
 ## The answer
 
-1. **298 of 494 scripts** can stop unfinished while the shell reports no error: something has been changed, something else is missing.
+1. **298 of 494 scripts** can stop unfinished while the shell reports no error: something has been changed, something else is missing. One byte where that can happen is enough to be counted. In the middle case such bytes are 3.6% of the script, and in 12 of the 298 there is only one.
    **By a narrow rule it is 182:** something lasting is in place (a file, a package, a service, a repository), and another such thing is missing.
 2. **Two lines close the gap:** a `{` before the script and a `}` after it. The shell must then read to the end before it runs anything. If the script begins with a `#!` line, the `{` goes after that line. If the script switches on `extglob` or sets an alias for its own use, test it: that can break inside braces.
 3. If you run someone else's script, save it first: `curl -fsSLo i.sh URL && bash i.sh`, or `sh i.sh` if the project's own line says `sh`.

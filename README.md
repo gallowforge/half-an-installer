@@ -18,11 +18,11 @@
 ## Try it on your own script
 
 ```
-./build.sh                      # once; needs Go and gcc
+./build.sh                      # once; needs Linux with systemd, Go and gcc
 ./try.py install.sh             # or: ./try.py install.sh bash
 ```
 
-It runs nothing of your script. It shows the lines where a cut would go unnoticed. For the small script in the paper, `./try.py src/example.sh.txt`:
+`try.py` needs Python 3.12 or later. It runs nothing of your script. It shows the lines where a cut would go unnoticed. For the small script in the paper, `./try.py src/example.sh.txt`:
 
 ```
 example.sh.txt, read as sh: 204 bytes, 203 places to cut

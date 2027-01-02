@@ -62,7 +62,7 @@ Needs Linux with `systemd`, `poppler` and [`uv`](https://docs.astral.sh/uv/); th
 | `paper/`, `paper-kit/` | text and figures; the program that sets the paper and checks it |
 | `SHA256SUMS` | the hash of every file here: `sha256sum -c SHA256SUMS` |
 
-**No project is named.** The released data hold neither names nor addresses, and the scripts are not here. The size of a script is in the data, so someone who fetches the same scripts could still recognise one. If your project is among them, the two lines above are all there is to do.
+**No counted script is named.** The released data hold neither names nor addresses, and the scripts are not here. The size of a script is in the data, so someone who fetches the same scripts could still recognise one. If your project is among them, the two lines above are all there is to do.
 
 ## Who
 

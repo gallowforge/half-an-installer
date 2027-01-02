@@ -1,6 +1,6 @@
 # Half an Installer
 
-`curl … | sh` runs a script while it arrives. If the download stops early, a part has run. We took the scripts that the READMEs of the 10,000 most starred GitHub repositories hand to a shell, 494 distinct ones, and worked out for a cut after **every byte but the last** what the shell has run by then and whether it reports an error. None of them was run. (22 well-known installers that we had read before the plan are not among them.)
+`curl … | sh` runs a script while it arrives. If the download stops early, a part has run. We took the scripts that the READMEs of the 10,000 most starred GitHub repositories hand to a shell, 494 distinct ones, and worked out for a cut after **every byte but the last** what the shell has run by then and whether it reports an error. None of them was run. (22 addresses of well-known installers that we had read before the plan are left out.)
 
 **Read the paper:** [5 pages](public/half-an-installer.pdf). Preprint, not peer reviewed.
 
@@ -58,7 +58,7 @@ Needs Linux with `systemd`, `poppler` and [`uv`](https://docs.astral.sh/uv/); th
 | `box` | the sandbox; every script of ours ran in it |
 | `paper/half-an-installer/data/` | the released data: for each script its size, shape and the outcome of every cut |
 | `tests/` | tests with a known answer: `./check` |
-| `pilot/` | 25 well-known installers read before the plan; not counted |
+| `pilot/` | 25 well-known installers read before the plan; not counted. 22 of the 566 addresses that we fetched led to one of them |
 | `paper/`, `paper-kit/` | text and figures; the program that sets the paper and checks it |
 | `SHA256SUMS` | the hash of every file here: `sha256sum -c SHA256SUMS` |
 
